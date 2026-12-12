@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-paper font-sans text-ink antialiased;
+}
+
+::selection {
+  background: #e4ddd0;
+}
+
+:focus-visible {
+  outline: 1px solid #1c1b19;
+  outline-offset: 3px;
+}
+
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 30px #f4f1eb inset;
+  -webkit-text-fill-color: #1c1b19;
+}
+
+.eyebrow {
+  @apply text-[11px] uppercase tracking-[0.18em] text-mute;
+}
+
+.field {
+  @apply w-full border-b border-line bg-transparent py-2 text-sm outline-none placeholder:text-mute/60 focus:border-ink;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center bg-ink px-4 py-2 text-sm text-paper;
+}
+
+.btn:disabled {
+  @apply opacity-40;
+}

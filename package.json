@@ -1,0 +1,15 @@
+{
+  "name": "atelier",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c dim,dim \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "db:setup": "npm run db:setup -w backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
